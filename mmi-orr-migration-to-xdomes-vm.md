@@ -2,17 +2,38 @@
 
 Completion planned for Friday March 27, 2020.
 
-2020-03-25 status: all is set up already on xdomes but with **temporary** URL-related settings so the system is visible at https://xdomes.tamucc.edu/mmisw/ont/.
+#### 2020-03-25 status
 
-Currently:
+All core pieces are already set up on xdomes but with **temporary** URL-related settings so the system is visible at https://xdomes.tamucc.edu/mmisw/ont/ for testing purposes.
 
-|name | ip|
-|--|--|
-|mmisw.org | 64.71.82.44 |
-|xdomes.tamucc.edu | 64.71.82.34 |
+## Cutover steps
 
-Cutover steps 
+- [ ] Final Mongo DB and ontology files transfer (Carlos)
+- [ ] Repopulate triple store (Carlos)
+- [ ] Basic functionality tests against https://xdomes.tamucc.edu/mmisw/ont/
 
-- 
+----
 
+- [ ] Set virtual host on xdomes for `mmisw.org` (Felimon / TAMUCC IS)
 
+    What's basically needed is something like the following:
+
+      <VirtualHost mmisw.org:443>
+          ProxyPass        /ont    http://localhost:39090/ont
+          ProxyPassReverse /ont    http://localhost:39090/ont
+          ProxyPass        /sparql http://localhost:30035/repositories/mmiorr
+          ProxyPassReverse /sparql http://localhost:30035/repositories/mmiorr
+          ... any other certificate-related settings, etc....
+      </VirtualHost>
+
+- [ ] Remove the temporary "MMI ORR" settings in `/etc/httpd/conf.d/ssl-virt.conf`.
+
+----
+
+- [ ] Apply IP cutover with domain name provider (John)
+
+----
+
+- [ ] Tests against mmisw.org once cutover propagates (All)
+
+- [ ] Declare victory.
