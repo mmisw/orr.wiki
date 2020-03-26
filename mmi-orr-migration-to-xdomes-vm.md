@@ -6,7 +6,7 @@ Completion planned for April 1, 2020.
 
 All core pieces are already set up on xdomes but with **temporary** URL-related settings so the system is visible at https://xdomes.tamucc.edu/mmisw/ont/ for testing purposes.
 
-**NOTE: Very limited VPN access may cause extra delays with this task.**
+**NOTE: Limited VPN access may cause extra delays with this task.**
 
 ## Cutover steps
 
