@@ -61,3 +61,18 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 ----
 
 - [ ] Declare victory
+
+----
+
+## Additional notes
+
+During the migration process:
+
+- installed java, required to run the CF watchdog program
+
+    ```
+    $ sudo yum install java-1.8.0-openjdk-devel
+
+    $ java -version
+    openjdk version "1.8.0_242"
+    ```
