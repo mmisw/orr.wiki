@@ -44,9 +44,16 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 
 ### NOTE: more to be done along with or after the cutover as time permits
 
-- [ ] CF vocabulary "watchdog"
-- [ ] CF browser https://mmisw.org/cfsn/
 - [ ] Documentation and webhook for doc update https://mmisw.org/orrdoc/
+  - almost there, for now visible at https://xdomes.tamucc.edu/mmisw.org/orrdoc/
+
+- [ ] API DOC: https://mmisw.org/ontapi/
+  - almost there, for now visible at https://xdomes.tamucc.edu/mmisw.org/ontapi/
+
+- [ ] CF vocabulary "watchdog"
+
+- [ ] CF browser https://mmisw.org/cfsn/
+
 - [ ] any others?
 
 - [ ] Declare victory
