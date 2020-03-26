@@ -28,7 +28,7 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
           ... any other certificate-related settings, etc....
       </VirtualHost>
 
-- [ ] Remove the temporary "MMI ORR" settings in `/etc/httpd/conf.d/ssl-virt.conf`.
+- [ ] Remove the temporary "MMI ORR" settings in `/etc/httpd/conf.d/ssl-vhosts.conf`.
 
 ----
 
