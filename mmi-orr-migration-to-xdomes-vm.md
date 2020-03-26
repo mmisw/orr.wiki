@@ -76,3 +76,12 @@ During the migration process:
     $ java -version
     openjdk version "1.8.0_242"
     ```
+
+- installed mkdocs, required to generate MMI ORR documentation
+
+    ```
+    $ sudo yum install mkdocs
+
+    $ mkdocs --version
+    mkdocs, version 0.14.0
+    ```
