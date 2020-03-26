@@ -37,3 +37,10 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 - [ ] Tests against mmisw.org once cutover propagates (All)
 
 - [ ] Declare victory.
+
+## NOTE: more to be done!
+
+Once done with the ORR, other pieces will need to be migrated as well including:
+- CF vocabulary "watchdog"
+- CF browser https://mmisw.org/cfsn/
+- any others?
