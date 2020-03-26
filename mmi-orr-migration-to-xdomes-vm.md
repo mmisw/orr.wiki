@@ -38,10 +38,11 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 
 - [ ] Tests against mmisw.org once cutover propagates (All)
 
-## NOTE: more to be done along with or after the cutover as time permits
+### NOTE: more to be done along with or after the cutover as time permits
 
 - [ ] CF vocabulary "watchdog"
 - [ ] CF browser https://mmisw.org/cfsn/
+- [ ] Documentation and webhook for doc update https://mmisw.org/orrdoc/
 - [ ] any others?
 
 - [ ] Declare victory
