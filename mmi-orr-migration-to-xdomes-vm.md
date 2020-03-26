@@ -1,10 +1,12 @@
 # MMI ORR migration to xdomes VM
 
-Completion planned for Friday March 27, 2020.
+Completion planned for April 1, 2020.
 
-#### 2020-03-25 status
+#### 2020-03-26 status
 
 All core pieces are already set up on xdomes but with **temporary** URL-related settings so the system is visible at https://xdomes.tamucc.edu/mmisw/ont/ for testing purposes.
+
+**NOTE: Very limited VPN access may cause extra delays with this task.**
 
 ## Cutover steps
 
@@ -36,11 +38,10 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 
 - [ ] Tests against mmisw.org once cutover propagates (All)
 
-- [ ] Declare victory.
+## NOTE: more to be done along with or after the cutover as time permits
 
-## NOTE: more to be done!
+- [ ] CF vocabulary "watchdog"
+- [ ] CF browser https://mmisw.org/cfsn/
+- [ ] any others?
 
-Once done with the ORR, other pieces will need to be migrated as well including:
-- CF vocabulary "watchdog"
-- CF browser https://mmisw.org/cfsn/
-- any others?
+- [ ] Declare victory
