@@ -16,7 +16,7 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 
 ----
 
-- [ ] Set virtual host on xdomes for `mmisw.org` (Felimon / TAMUCC IS)
+- [ ] Set virtual host on xdomes for `mmisw.org` (Felimon / TAMUCC IT)
 
     What's basically needed is something like the following:
 
