@@ -21,15 +21,17 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
     What's basically needed is something like the following:
 
       <VirtualHost mmisw.org:443>
+          DocumentRoot "/var/www/html/mmisw.org"
           ProxyPass        /ont    http://localhost:39090/ont
           ProxyPassReverse /ont    http://localhost:39090/ont
           ProxyPass        /sparql http://localhost:30035/repositories/mmiorr
           ProxyPassReverse /sparql http://localhost:30035/repositories/mmiorr
-
           Alias /ontapi    /var/www/html/mmisw.org/ontapi
           Alias /orrdoc    /var/www/html/mmisw.org/orrdoc
+          # Carlos can be take care of further adjustments here.
 
-          ... any other certificate-related settings, etc....
+          # TAMUCC IT to take care of certificate-related settings, etc.
+          # ...
       </VirtualHost>
 
 - [ ] Remove the temporary "MMI ORR" settings in `/etc/httpd/conf.d/ssl-vhosts.conf`.
@@ -115,7 +117,7 @@ During the migration process:
 
 ### mmisw.org directory
 
-- Located at `/var/www/html/mmisw.org`
+- Located at `/var/www/html/mmisw.org`, this will be the DocumentRoot for the mmisw.org VirtualHost
 
 - Fixed permission issue with contents under `experimental` with: `chcon -R unconfined_u:object_r:httpd_sys_content_t:s0 experimental`. See https://cwiki.apache.org/confluence/display/HTTPD/13PermissionDenied.
 
