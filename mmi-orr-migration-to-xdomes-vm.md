@@ -4,7 +4,7 @@ Completion planned for April 1, 2020.
 
 #### 2020-03-26 status
 
-All core pieces are already set up on xdomes but with **temporary** URL-related settings so the system is visible at https://xdomes.tamucc.edu/mmisw/ont/ for testing purposes.
+All core pieces are already set up on xdomes but with **temporary** URL-related settings so the system is visible at https://xdomes.tamucc.edu/mmisw.org/ont/ for testing purposes.
 
 **NOTE: Limited VPN access may cause extra delays with this task.**
 
@@ -12,7 +12,7 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 
 - [ ] Final Mongo DB and ontology files transfer (Carlos)
 - [ ] Repopulate triple store (Carlos)
-- [ ] Basic functionality tests against https://xdomes.tamucc.edu/mmisw/ont/
+- [ ] Basic functionality tests against https://xdomes.tamucc.edu/mmisw.org/ont/
 
 ----
 
@@ -30,7 +30,7 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
           Alias /orrdoc    /var/www/html/mmisw.org/orrdoc
           # Carlos can be take care of further adjustments here.
 
-          # TAMUCC IT to take care of certificate-related settings, etc.
+          # TAMUCC IT please take care of certificate-related settings, etc.
           # ...
       </VirtualHost>
 
@@ -53,7 +53,7 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
   - almost there, supporting software in place and crontab ready to be enabled
 
 - [ ] CF browser https://mmisw.org/cfsn/
-  - almost there, for now visible at https://xdomes.tamucc.edu/mmisw/cfsn/
+  - almost there, for now visible at https://xdomes.tamucc.edu/mmisw.org/cfsn/
 
 ----
 
