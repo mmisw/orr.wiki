@@ -59,7 +59,7 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 
 - [ ] Tests against mmisw.org as IP cutover propagates (All)
   - [ ] https://mmisw.org/ont
-  - [ ] https://mmisw.org/sparql
+  - [ ] https://mmisw.org/ont/sparql
   - [ ] https://mmisw.org/orrdoc/
   - [ ] https://mmisw.org/ontapi/
   - [ ] https://mmisw.org/cfsn/
