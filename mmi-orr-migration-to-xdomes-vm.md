@@ -42,12 +42,6 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 
 ----
 
-- [ ] Tests against mmisw.org once cutover propagates (All)
-
-----
-
-### Other pieces
-
 - [ ] Documentation and webhook for doc update https://mmisw.org/orrdoc/
   - almost there, for now visible at https://xdomes.tamucc.edu/mmisw.org/orrdoc/
   - supporting software in place
@@ -61,9 +55,15 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 - [ ] CF browser https://mmisw.org/cfsn/
   - almost there, for now visible at https://xdomes.tamucc.edu/mmisw/cfsn/
 
-- [ ] any others?
-
 ----
+
+- [ ] Tests against mmisw.org as IP cutover propagates (All)
+  - [ ] https://mmisw.org/ont
+  - [ ] https://mmisw.org/sparql
+  - [ ] https://mmisw.org/orrdoc/
+  - [ ] https://mmisw.org/ontapi/
+  - [ ] https://mmisw.org/cfsn/
+  - [ ] https://mmisw.org/experimental/vbrowser/
 
 - [ ] Declare victory
 
