@@ -48,13 +48,16 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 
 - [ ] Documentation and webhook for doc update https://mmisw.org/orrdoc/
   - almost there, for now visible at https://xdomes.tamucc.edu/mmisw.org/orrdoc/
+  - supporting software in place
 
 - [ ] API DOC: https://mmisw.org/ontapi/
   - almost there, for now visible at https://xdomes.tamucc.edu/mmisw.org/ontapi/
 
 - [ ] CF vocabulary "watchdog"
+  - almost there, supporting software in place and crontab ready to be enabled
 
 - [ ] CF browser https://mmisw.org/cfsn/
+  - almost there, for now visible at https://xdomes.tamucc.edu/mmisw/cfsn/
 
 - [ ] any others?
 
