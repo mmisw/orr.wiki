@@ -66,6 +66,8 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 
 ## Additional notes
 
+### Software installed
+
 During the migration process:
 
 - installed java, required to run the CF watchdog program
@@ -85,3 +87,25 @@ During the migration process:
     $ mkdocs --version
     mkdocs, version 0.14.0
     ```
+
+### Migration scripts
+
+- `export-mongo-collections.sh` to export mongo data on previous mmisw machine:
+
+    ```
+    for c in organizations users ontologies; do
+      echo "importing $c ..."
+      mongoexport --collection=$c --db=orr-ont --out=$c.json
+    done
+    ```
+
+- `import-mongo-collections.sh` to import mongo data on xdomes machine:
+
+    ```
+    for c in organizations users ontologies; do
+      echo "importing $c ..."
+      mongoimport --collection=$c --db=orr-ont --mode=upsert --file=$c.json
+    done
+    ```
+
+    Note that this script, along with the `*.json` files are first `docker cp`-ed to the `mmisw-mongo` container, where the script is then run.
