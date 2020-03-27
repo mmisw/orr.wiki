@@ -112,3 +112,11 @@ During the migration process:
     ```
 
     Note that this script, along with the `*.json` files are first `docker cp`-ed to the `mmisw-mongo` container, where the script is then run.
+
+### mmisw.org directory
+
+- Located at `/var/www/html/mmisw.org`
+
+- Fixed permission issue with contents under `experimental` with: `chcon -R unconfined_u:object_r:httpd_sys_content_t:s0 experimental`. See https://cwiki.apache.org/confluence/display/HTTPD/13PermissionDenied.
+
+  
