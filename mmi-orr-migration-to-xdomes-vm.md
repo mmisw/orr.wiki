@@ -99,7 +99,7 @@ During the migration process:
 
     ```
     for c in organizations users ontologies; do
-      echo "importing $c ..."
+      echo "exporting $c ..."
       mongoexport --collection=$c --db=orr-ont --out=$c.json
     done
     ```
@@ -113,7 +113,7 @@ During the migration process:
     done
     ```
 
-    Note that this script, along with the `*.json` files are first `docker cp`-ed to the `mmisw-mongo` container, where the script is then run.
+    Note that this script, along with the exported `*.json` files are first `docker cp`-ed to the `mmisw-mongo` container, where the script is then run.
 
 ### mmisw.org directory
 
