@@ -10,14 +10,18 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 
 ## Cutover steps
 
+Carlos:
+
 - [x] shutdown tomcat on current mmisw
-- [x] Final Mongo DB and ontology files transfer (Carlos)
+- [x] Final Mongo DB and ontology files transfer
 - [x] Repopulate triple store (Carlos)
 - [x] Basic functionality tests against https://xdomes.tamucc.edu/mmisw.org/ont/
 
 ----
 
-- [ ] Set virtual host on xdomes for `mmisw.org` (Felimon / TAMUCC IT)
+Felimon / TAMUCC IT:
+
+- [ ] Set virtual host on xdomes for `mmisw.org`
 
     What's basically needed is something like the following:
 
@@ -37,13 +41,21 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 
 - [ ] Remove the temporary "MMI ORR" settings in `/etc/httpd/conf.d/ssl-vhosts.conf` (Felimon / TAMUCC IT)
 
+---
+
+Carlos:
+
 - [x] Adjust ORR config to revert the temporary URL settings so they are now mmisw.org-based
 
 ----
 
-- [ ] Apply IP cutover with domain name provider (John)
+John:
+
+- [ ] Apply IP cutover with domain name provider
 
 ----
+
+Carlos:
 
 - [ ] Documentation and webhook for doc update https://mmisw.org/orrdoc/
   - almost there, for now visible at https://xdomes.tamucc.edu/mmisw.org/orrdoc/
@@ -60,7 +72,9 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 
 ----
 
-- [ ] Tests against mmisw.org as IP cutover propagates (All)
+All:
+
+- [ ] Tests against mmisw.org as IP cutover propagates
   - [ ] https://mmisw.org/ont
   - [ ] https://mmisw.org/ont/sparql
   - [ ] https://mmisw.org/orrdoc/
