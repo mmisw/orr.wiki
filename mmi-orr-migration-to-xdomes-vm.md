@@ -11,9 +11,9 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 ## Cutover steps
 
 - [x] shutdown tomcat on current mmisw
-- [ ] Final Mongo DB and ontology files transfer (Carlos)
-- [ ] Repopulate triple store (Carlos)
-- [ ] Basic functionality tests against https://xdomes.tamucc.edu/mmisw.org/ont/
+- [x] Final Mongo DB and ontology files transfer (Carlos)
+- [x] Repopulate triple store (Carlos)
+- [x] Basic functionality tests against https://xdomes.tamucc.edu/mmisw.org/ont/
 
 ----
 
