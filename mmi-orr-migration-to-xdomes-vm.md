@@ -2,14 +2,15 @@
 
 Completion planned for April 1, 2020.
 
-#### 2020-03-26 status
+**NOTE: Limited VPN access may cause extra delays with this task.**
+
+#### 2020-04-01 Completion in progress
 
 All core pieces are already set up on xdomes but with **temporary** URL-related settings so the system is visible at https://xdomes.tamucc.edu/mmisw.org/ont/ for testing purposes.
 
-**NOTE: Limited VPN access may cause extra delays with this task.**
-
 ## Cutover steps
 
+- [x] shutdown tomcat on current mmisw
 - [ ] Final Mongo DB and ontology files transfer (Carlos)
 - [ ] Repopulate triple store (Carlos)
 - [ ] Basic functionality tests against https://xdomes.tamucc.edu/mmisw.org/ont/
