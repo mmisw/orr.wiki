@@ -12,10 +12,15 @@ All core pieces are already set up on xdomes but with **temporary** URL-related 
 
 Carlos:
 
-- [x] shutdown tomcat on current mmisw
+- [x] Shutdown tomcat on current mmisw
 - [x] Final Mongo DB and ontology files transfer
 - [x] Repopulate triple store (Carlos)
 - [x] Basic functionality tests against https://xdomes.tamucc.edu/mmisw.org/ont/
+- [x] Adjust ORR config to revert the temporary URL settings so they are now mmisw.org-based
+- [x] Disable all cronjobs on current mmisw: 
+  - ORR launch
+  - documentation webhook
+  - cf2rdf watchdog
 
 ----
 
@@ -41,12 +46,6 @@ Felimon / TAMUCC IT:
 
 - [ ] Remove the temporary "MMI ORR" settings in `/etc/httpd/conf.d/ssl-vhosts.conf`
 
----
-
-Carlos:
-
-- [x] Adjust ORR config to revert the temporary URL settings so they are now mmisw.org-based
-
 ----
 
 John:
@@ -56,6 +55,11 @@ John:
 ----
 
 Carlos:
+
+- [ ] Enable mmisw-related cronjobs on xdomes: 
+  - ORR launch
+  - documentation webhook
+  - cf2rdf watchdog
 
 - [ ] Documentation and webhook for doc update https://mmisw.org/orrdoc/
   - almost there, for now visible at https://xdomes.tamucc.edu/mmisw.org/orrdoc/
