@@ -6,8 +6,6 @@ Completion planned for April 1, 2020.
 
 #### 2020-04-01 Completion in progress
 
-All core pieces are already set up on xdomes but with **temporary** URL-related settings so the system is visible at https://xdomes.tamucc.edu/mmisw.org/ont/ for testing purposes.
-
 ## Cutover steps
 
 Carlos:
@@ -26,7 +24,7 @@ Carlos:
 
 Felimon / TAMUCC IT:
 
-- [ ] Set virtual host on xdomes for `mmisw.org` and any relevant certificates.
+- [ ] Set virtual host on xdomes for `mmisw.org` and enable any relevant certificates.
 
     What's basically needed is something like the following:
 
@@ -77,7 +75,7 @@ Carlos:
 
 All:
 
-- [ ] Tests against mmisw.org as IP cutover propagates
+- [ ] Tests against mmisw.org as IP cutover propagates (new IP for mmisw.org is `64.71.82.34`)
   - [ ] https://mmisw.org/ont
   - [ ] https://mmisw.org/ont/sparql
   - [ ] https://mmisw.org/orrdoc/
