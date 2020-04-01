@@ -57,7 +57,6 @@ John:
 Carlos:
 
 - [ ] Enable mmisw-related cronjobs on xdomes: 
-  - ORR launch
   - documentation webhook
   - cf2rdf watchdog
 
