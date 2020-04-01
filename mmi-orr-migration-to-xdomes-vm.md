@@ -39,7 +39,7 @@ Felimon / TAMUCC IT:
           # ...
       </VirtualHost>
 
-- [ ] Remove the temporary "MMI ORR" settings in `/etc/httpd/conf.d/ssl-vhosts.conf` (Felimon / TAMUCC IT)
+- [ ] Remove the temporary "MMI ORR" settings in `/etc/httpd/conf.d/ssl-vhosts.conf`
 
 ---
 
