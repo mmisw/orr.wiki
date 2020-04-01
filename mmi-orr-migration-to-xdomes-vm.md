@@ -26,7 +26,7 @@ Carlos:
 
 Felimon / TAMUCC IT:
 
-- [ ] Set virtual host on xdomes for `mmisw.org`
+- [ ] Set virtual host on xdomes for `mmisw.org` and any relevant certificates.
 
     What's basically needed is something like the following:
 
@@ -50,7 +50,7 @@ Felimon / TAMUCC IT:
 
 John:
 
-- [ ] Apply IP cutover with domain name provider
+- [x] Apply IP cutover with domain name provider
 
 ----
 
