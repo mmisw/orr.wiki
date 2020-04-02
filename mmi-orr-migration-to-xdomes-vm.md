@@ -1,6 +1,11 @@
 # MMI ORR migration to xdomes VM
 
-#### 2020-04-01 Completed
+#### 2020-04-01 Status: Completed.
+
+As part of this task:
+
+- MMI ORR is now running version [3.8.9](https://mmisw.org/orrdoc/changes/) (from 3.7.0).
+- MMI ORR is now running in a dockerized way (like other ORR instances out there).
 
 ## Cutover steps
 
