@@ -30,9 +30,6 @@ Felimon / TAMUCC IT:
           ProxyPassReverse /ont    http://localhost:39090/ont
           ProxyPass        /sparql http://localhost:30035/repositories/mmiorr
           ProxyPassReverse /sparql http://localhost:30035/repositories/mmiorr
-          Alias /ontapi    /var/www/html/mmisw.org/ontapi
-          Alias /orrdoc    /var/www/html/mmisw.org/orrdoc
-          # Carlos can be take care of further adjustments here.
 
           # TAMUCC IT: certificate-related settings.
           # ...
