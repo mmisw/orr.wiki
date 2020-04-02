@@ -7,6 +7,8 @@ As part of this task:
 - MMI ORR is now running version [3.8.9](https://mmisw.org/orrdoc/changes/) (from 3.7.0).
 - MMI ORR is now running in a dockerized way (like other ORR instances out there).
 
+Many thanks to Felimon Gayanilo and Phil Hale (TAMUCC), and John Graybeal (Stanford) for your assistance.
+
 ## Cutover steps
 
 Carlos:
