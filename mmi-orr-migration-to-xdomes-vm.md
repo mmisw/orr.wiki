@@ -9,7 +9,7 @@ Carlos:
 - [x] Shutdown tomcat on current mmisw
 - [x] Final Mongo DB and ontology files transfer
 - [x] Repopulate triple store (Carlos)
-- [x] Basic functionality tests against https://xdomes.tamucc.edu/mmisw.org/ont/
+- [x] Basic functionality tests against `https://xdomes.tamucc.edu/mmisw.org/ont/`
 - [x] Adjust ORR config to revert the temporary URL settings so they are now mmisw.org-based
 - [x] Disable all cronjobs on current mmisw: 
   - ORR launch
