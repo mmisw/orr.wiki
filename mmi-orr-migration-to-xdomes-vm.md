@@ -1,10 +1,6 @@
 # MMI ORR migration to xdomes VM
 
-Completion planned for April 1, 2020.
-
-**NOTE: Limited VPN access may cause extra delays with this task.**
-
-#### 2020-04-01 Completion in progress
+#### 2020-04-01 Completed
 
 ## Cutover steps
 
@@ -24,7 +20,7 @@ Carlos:
 
 Felimon / TAMUCC IT:
 
-- [ ] Set virtual host on xdomes for `mmisw.org` and enable any relevant certificates.
+- [x] Set virtual host on xdomes for `mmisw.org` and enable any relevant certificates.
 
     What's basically needed is something like the following:
 
@@ -38,11 +34,18 @@ Felimon / TAMUCC IT:
           Alias /orrdoc    /var/www/html/mmisw.org/orrdoc
           # Carlos can be take care of further adjustments here.
 
-          # TAMUCC IT please take care of certificate-related settings, etc.
+          # TAMUCC IT: certificate-related settings.
           # ...
       </VirtualHost>
 
-- [ ] Remove the temporary "MMI ORR" settings in `/etc/httpd/conf.d/ssl-vhosts.conf`
+- [x] Remove the temporary "MMI ORR" settings in `/etc/httpd/conf.d/ssl-vhosts.conf`
+
+        ProxyPass        /mmisw.org/ont    http://localhost:39090/ont
+        ProxyPassReverse /mmisw.org/ont    http://localhost:39090/ont
+        ProxyPass        /mmisw.org/sparql http://localhost:30035/repositories/mmiorr
+        ProxyPassReverse /mmisw.org/sparql http://localhost:30035/repositories/mmiorr    
+        Alias "/mmisw.org"  "/var/www/html/mmisw.org"
+
 
 ----
 
@@ -72,13 +75,13 @@ Carlos:
 
 All:
 
-- [ ] Tests against mmisw.org as IP cutover propagates (new IP for mmisw.org is `64.71.82.34`)
-  - [ ] https://mmisw.org/ont
-  - [ ] https://mmisw.org/ont/sparql
-  - [ ] https://mmisw.org/orrdoc/
-  - [ ] https://mmisw.org/ontapi/
-  - [ ] https://mmisw.org/cfsn/
-  - [ ] https://mmisw.org/experimental/vbrowser/
+- [x] Tests against mmisw.org as IP cutover propagates (new IP for mmisw.org is `64.71.82.34`)
+  - [x] https://mmisw.org/ont
+  - [x] https://mmisw.org/ont/sparql
+  - [x] https://mmisw.org/orrdoc/
+  - [x] https://mmisw.org/ontapi/
+  - [x] https://mmisw.org/cfsn/
+  - [x] https://mmisw.org/experimental/vbrowser/
 
 - [ ] Declare victory
 
@@ -132,7 +135,7 @@ During the migration process:
 
 ### mmisw.org directory
 
-- Located at `/var/www/html/mmisw.org`, this will be the DocumentRoot for the mmisw.org VirtualHost
+- Located at `/var/www/html/mmisw.org`, this is the `DocumentRoot` for the mmisw.org VirtualHost.
 
 - Fixed permission issue with contents under `experimental` with: `chcon -R unconfined_u:object_r:httpd_sys_content_t:s0 experimental`. See https://cwiki.apache.org/confluence/display/HTTPD/13PermissionDenied.
 
