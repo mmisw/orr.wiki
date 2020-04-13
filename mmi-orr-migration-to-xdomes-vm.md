@@ -1,13 +1,19 @@
 # MMI ORR migration to xdomes VM
 
-#### 2020-04-01 Status: Completed.
+Many thanks to Felimon Gayanilo and Phil Hale (TAMUCC), and John Graybeal (Stanford) for your assistance.
+
+#### Status
+
+- 2020-04-01 - Migration completed
+- 2020-04-12 - Satisfactory testing of all services
+
+----
 
 As part of this task:
 
 - MMI ORR is now running version [3.8.9](https://mmisw.org/orrdoc/changes/) (from 3.7.0).
 - MMI ORR is now running in a dockerized way (like other ORR instances out there).
 
-Many thanks to Felimon Gayanilo and Phil Hale (TAMUCC), and John Graybeal (Stanford) for your assistance.
 
 ## Cutover steps
 
@@ -87,7 +93,7 @@ All:
   - [x] https://mmisw.org/cfsn/
   - [x] https://mmisw.org/experimental/vbrowser/
 
-- [ ] Declare victory
+- [x] Declare victory
 
 ----
 
